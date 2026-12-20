@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#03050a" />
+  <title>Retail & SME Operation Center</title>
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <canvas id="bgCanvas" class="bg-canvas" aria-hidden="true"></canvas>
+  <div class="animated-bg" aria-hidden="true">
+    <span class="orb orb-one"></span><span class="orb orb-two"></span><span class="orb orb-three"></span>
+    <div class="grid-glow"></div>
+  </div>
+
+  <main class="page-shell">
+    <nav class="topbar" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="Basata Home">
+        <img src="images/EP-removebg-preview.png" alt="Basata Logo" />
+      </a>
+    </nav>
+
+    <section class="hero">
+      <p class="eyebrow">Basata Pay</p>
+      <h1>Basata Operation Center</h1>
+      <p class="hero-copy">Choose a service to open its Google Form or Google Sheet.</p>
+    </section>
+
+    <section class="requests-section" aria-label="Operation requests">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">REQUESTS HUB</span>
+          <h2>Operations Requests</h2>
+        </div>
+        <span class="section-count" id="serviceCount"></span>
+      </div>
+
+      <!--
+        ADDING A NEW BOX:
+        Copy one .service-card block below and change:
+        1) data-title
+        2) data-form-url
+        3) data-sheet-url
+        The responsive grid will place it automatically with the same style.
+      -->
+      <div class="services-grid" id="servicesGrid">
+
+        <article class="service-card" data-title="Cash Center" data-form-url="" data-sheet-url="https://docs.google.com/spreadsheets/d/19suQV13TpJLRgP2OopTctn1qnL5deKsrofCgjhPIFBE/edit?gid=0#gid=0">
+          <div class="service-top"><span class="service-number">01</span></div>
+          <h3>Cash Center</h3>
+          <p>Access the Cash Center form and view submitted records</p>
+          <div class="service-actions">
+            <a class="action-btn form-btn" target="_blank" rel="noopener noreferrer" href="" aria-disabled="true"><span>Google Form</span></a>
+            <a class="action-btn sheet-btn" target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/19suQV13TpJLRgP2OopTctn1qnL5deKsrofCgjhPIFBE/edit?gid=0#gid=0"><span>Google Sheet</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-title="Italian Car Request Form"
+          data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSdofwyFG4mMatnshLZMVj8DKkq3XZ-oZEjWA-ShsfixpVXmIQ/viewform?usp=header"
+          data-sheet-url="https://docs.google.com/spreadsheets/d/1Pujk9aEcbA19xpt--LeIYgkk1nSt-5ValEQhu3ZO6Rs/edit?resourcekey=&gid=1005681567#gid=1005681567">
+          <div class="service-top"><span class="service-number">02</span></div>
+          <h3>Italian Car Request Form</h3>
+          <p>Italian Car Request Form and view submitted records</p>
+          <div class="service-actions">
+            <a class="action-btn form-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdofwyFG4mMatnshLZMVj8DKkq3XZ-oZEjWA-ShsfixpVXmIQ/viewform?usp=header"><span>Google
+                Form</span></a>
+            <a class="action-btn sheet-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/spreadsheets/d/1Pujk9aEcbA19xpt--LeIYgkk1nSt-5ValEQhu3ZO6Rs/edit?resourcekey=&gid=1005681567#gid=1005681567"><span>Google
+                Sheet</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-title="Cash Center in Store Request Form"
+          data-form-url=""
+          data-sheet-url="">
+          <div class="service-top"><span class="service-number">03</span></div>
+          <h3>Cash Reservation Request Form</h3>
+          <p>Submit and view in-store Cash Center requests</p>
+          <div class="service-actions">
+            <a class="action-btn form-btn" target="_blank" rel="noopener noreferrer"
+              href="" aria-disabled="true"><span>Google
+                Form</span></a>
+            <a class="action-btn sheet-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/spreadsheets/d/192ncdKGJpCGi106e4tQpOsGfeP-SSgrmgy2Mt33rjNc/edit?gid=1990308216#gid=1990308216"><span>Google
+                Sheet</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-title="Cash Center in Store Request Form"
+          data-form-url="https://docs.google.com/forms/d/e/1FAIpQLScxSc8zzZVl1dRdrblARRzJWEUot4x8IxVi-wvoPxBXsDWL9Q/viewform?usp=publish-editor">
+          <div class="service-top"><span class="service-number">04</span></div>
+          <h3>Authorized Request Form</h3>
+          <p>Submit and view Authorized requests</p>
+          <div class="service-actions">
+            <a class="action-btn form-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/forms/d/e/1FAIpQLScxSc8zzZVl1dRdrblARRzJWEUot4x8IxVi-wvoPxBXsDWL9Q/viewform?usp=publish-editor"><span>Google
+                Form</span></a>
+            <a class="action-btn sheet-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/spreadsheets/d/1uGIWiMzPWnw8pi2VT1WpgSvmG3X1m41o_x7zW8QZas0/edit?resourcekey=&gid=1351632095#gid=1351632095g"><span>Google
+                Sheet</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-title="Italian Car Request Form"
+          data-form-url=""
+          data-sheet-url="https://docs.google.com/spreadsheets/d/1y1WzPcSJNfUYICP4GoNoWUSySc6wzDK7bTy1OazmvuI/edit?gid=0#gid=0">
+          <div class="service-top"><span class="service-number">05</span></div>
+          <h3>Exception Acceptance Card</h3>
+          <p>Exception Acceptance Card view submitted records</p>
+          <div class="service-actions">
+            <a class="action-btn form-btn" target="_blank" rel="noopener noreferrer"
+              href="" aria-disabled="true"><span>Google
+                Form</span></a>
+            <a class="action-btn sheet-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/spreadsheets/d/1y1WzPcSJNfUYICP4GoNoWUSySc6wzDK7bTy1OazmvuI/edit?gid=0#gid=0"><span>Google
+                Sheet</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-title="Add Bank"
+          data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSex92l0f0P0Hk-r-aLyUmaysn7mrUE2QguJHuWJOZX4uLJ-Ng/viewform?usp=header"
+          data-sheet-url="https://docs.google.com/spreadsheets/d/1TMiyqLRqaRR2xThFG9lNGt09EQ1SCRjf9M2yjb6VqLU/edit?resourcekey&usp=forms_web_b&urp=linked#gid=1847760542">
+          <div class="service-top"><span class="service-number">06</span></div>
+          <h3>Settlement Method Change Form</h3>
+          <p>Submit a new Bank request and view submitted records</p>
+          <div class="service-actions">
+            <a class="action-btn form-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSex92l0f0P0Hk-r-aLyUmaysn7mrUE2QguJHuWJOZX4uLJ-Ng/viewform?usp=header"><span>Google
+                Form</span></a>
+            <a class="action-btn sheet-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/spreadsheets/d/1TMiyqLRqaRR2xThFG9lNGt09EQ1SCRjf9M2yjb6VqLU/edit?resourcekey&usp=forms_web_b&urp=linked#gid=1847760542"><span>Google
+                Sheet</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-title="Deactivate Template" data-form-url="" data-sheet-url="">
+          <div class="service-top"><span class="service-number">07</span></div>
+          <h3>Deactivate Merchant Template</h3>
+          <p>Submit a Deactivate Template request and view submitted records</p>
+          <div class="service-actions">
+            <a class="action-btn form-btn" target="_blank" rel="noopener noreferrer" href="" aria-disabled="true"><span>Google Form</span></a>
+            <a class="action-btn sheet-btn" target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1EVWv7XprxNNmyiGhcD32kWY1OwVpLdtEhortCZvMvrg/edit?gid=1447857403#gid=1447857403"><span>Google Sheet</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-title="Cash Center in Store Request Form"
+          data-form-url="">
+          <div class="service-top"><span class="service-number">08</span></div>
+          <h3>Reactivate Merchant Template</h3>
+          <p>Submit and view Reactivate Merchant Requests</p>
+          <div class="service-actions">
+            <a class="action-btn form-btn" target="_blank" rel="noopener noreferrer"
+              href="" aria-disabled=""><span>Google
+                Form</span></a>
+            <a class="action-btn sheet-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/spreadsheets/d/13tPbzpU3FQT93tnf5EjRjNbxMv-kUEz77VaJoF-7_wY/edit?gid=0#gid=0"><span>Google
+                Sheet</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-title="Cash Center in Store Request Form"
+          data-form-url="">
+          <div class="service-top"><span class="service-number">09</span></div>
+          <h3>New terminal Request</h3>
+          <p>Submit and view New terminals requests</p>
+          <div class="service-actions">
+            <a class="action-btn form-btn" target="_blank" rel="noopener noreferrer"
+              href="" aria-disabled="true"><span>Google
+                Form</span></a>
+            <a class="action-btn sheet-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/spreadsheets/d/1OREFXIuqZ9-S_w0mw85cw16isOKOyBW4Fyl1QNapwdQ/edit?gid=0#gid=0"><span>Google
+                Sheet</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-title="Vodafone cash Key & SME Form" data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSfkl6Dxw9WUpg0cAVs1xg_KFZ0eMho-lfSJyUcU_yBXCT1Qiw/viewform?usp=header" data-sheet-url="https://docs.google.com/spreadsheets/d/1o66-kxVjdaFXVtKnRjg8t249Dapo_jdJhSZYetxUIsI/edit?resourcekey=&gid=1712570243#gid=1712570243">
+          <div class="service-top"><span class="service-number">10</span></div>
+          <h3>Vodafone cash Retail & SME Form</h3>
+          <p>Submit Vodafone Cash Retail & SME requests and view submitted records</p>
+          <div class="service-actions">
+            <a class="action-btn form-btn" target="_blank" rel="noopener noreferrer" href="https://docs.google.com/forms/d/e/1FAIpQLSfkl6Dxw9WUpg0cAVs1xg_KFZ0eMho-lfSJyUcU_yBXCT1Qiw/viewform?usp=header"><span>Google Form</span></a>
+            <a class="action-btn sheet-btn" target="_blank" rel="noopener noreferrer" href="https://docs.google.com/spreadsheets/d/1o66-kxVjdaFXVtKnRjg8t249Dapo_jdJhSZYetxUIsI/edit?resourcekey=&gid=1712570243#gid=1712570243"><span>Google Sheet</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-title="Serial Replacement"
+          data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSdL3_dAJ9CNDSz2OY7sPYCWQxLJcJolKPzsSnJHKdaWiL9iog/viewform?usp=header"
+          data-sheet-url="PASTE_GOOGLE_SHEET_LINK_HERE">
+          <div class="service-top"><span class="service-number">11</span></div>
+          <h3>Serial Replacement</h3>
+          <p>Submit Serial Replacement requests and view submitted records</p>
+          <div class="service-actions">
+            <a class="action-btn form-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdL3_dAJ9CNDSz2OY7sPYCWQxLJcJolKPzsSnJHKdaWiL9iog/viewform?usp=header"><span>Google
+                Form</span></a>
+            <a class="action-btn sheet-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/spreadsheets/d/1XfbwIafYujP7PfMgW6bQZmxiJrwpnyobxaiwPUTFPKU/edit?resourcekey=&gid=1199903845#gid=1199903845"><span>Google
+                Sheet</span></a>
+          </div>
+        </article>
+
+        <article class="service-card" data-title="DVR"
+          data-form-url="https://docs.google.com/forms/d/e/1FAIpQLSdL3_dAJ9CNDSz2OY7sPYCWQxLJcJolKPzsSnJHKdaWiL9iog/viewform?usp=header"
+          data-sheet-url="PASTE_GOOGLE_SHEET_LINK_HERE">
+          <div class="service-top"><span class="service-number">12</span></div>
+          <h3>DVR</h3>
+          <p>Submit DVR requests and view submitted records</p>
+          <div class="service-actions">
+            <a class="action-btn form-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSeK65GTqZzu2-VSiDKX2wiholYWx3WvFdqlW6QL1_j0QZ2D3g/viewform?usp=header"><span>Google
+                Form</span></a>
+            <a class="action-btn sheet-btn" target="_blank" rel="noopener noreferrer"
+              href="https://docs.google.com/spreadsheets/d/16TiaO8O8v6ZKKjxCDs9b9z1brHgLdbQj8OOmkuGaB9g/edit?resourcekey=&gid=749229315#gid=749229315"><span>Google
+                Sheet</span></a>
+          </div>
+        </article>
+        
+
+       
+        
+      </div>
+    </section>
+
+    <!-- REPORTS: replace each placeholder URL with its Google Sheet URL -->
+    <section class="requests-section" aria-label="Report">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">REPORTS HUB</span>
+          <h2>Reports</h2>
+        </div>
+      </div>
+      <ul class="report-list">
+        <li><a class="report-link is-placeholder" href="" aria-disabled="true">Contracts Tracking<span> ↗</span></a></li>
+        <li><a class="report-link is-placeholder" href="" aria-disabled="true">Updated Acceptance Accounts Data<span> ↗</span></a></li>
+        <li><a class="report-link is-placeholder" href="#" aria-disabled="true">Dashboard<span> ↗</span></a></li>
+      </ul>
+    </section>
+
+    <!-- DEPARTMENTS: add supervisor names and Google Sheet URLs to each select -->
+    <section class="requests-section" aria-label="Business Department">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">TEAM WORKSPACE</span>
+          <h2>Business Department</h2>
+        </div>
+      </div>
+      <div class="department-grid">
+        <div class="department-card">
+          <h3>SME</h3>
+          <label for="smeSupervisors">Choose Supervisor</label>
+          <select id="smeSupervisors" class="supervisor-select">
+            <option value="">Select</option>
+            <option value="https://docs.google.com/spreadsheets/d/1zuLoIuBh3n_M9LaYIYXXZeySxQ0TJg7DxCKDzS4AdTM/edit?gid=1232575751#gid=1232575751">Mahmoud Gamal</option>
+          </select>
+        </div>
+        <div class="department-card">
+          <h3>Retail</h3>
+          <label for="retailSupervisors">Choose Supervisor</label>
+          <select id="retailSupervisors" class="supervisor-select">
+            <option value="">Select</option>
+            <option value="https://docs.google.com/spreadsheets/d/1AT_Iqk0VsZWKEXb081tEsktNW_VHleSKTyJWIn_95S4/edit?gid=728547760#gid=728547760">Eiad</option>
+            <option value="https://docs.google.com/spreadsheets/u/2/d/1eIIHXsLhJJvtVsDbx_whoDW09Ufzu-rzbNPnfGvPI2w/edit?gid=728547760#gid=728547760">Emad</option>
+            <option value="https://docs.google.com/spreadsheets/u/2/d/1WaOB4jrBDaeU0As47HF_0c4zsQjqnmuSPKPPDRUnZ50/edit?gid=0#gid=0">Makram</option>
+            <option value="https://docs.google.com/spreadsheets/u/2/d/1fcbu6h2qEGCpZ8J2arOJSympr_8rg_a9rP6qvrt-SNk/edit?gid=728547760#gid=728547760">Karl</option>
+            <option value="https://docs.google.com/spreadsheets/d/11VrcKpCRPKhJPyYEJIW-GDVMpMiL6RRiukZOHSrd4yw/edit?gid=0#gid=0">Mohamd Abdel Elrazek</option>
+            <option value="https://docs.google.com/spreadsheets/d/1mDlX1TIiyW1qptT_y8xZm2NVsZfa0yZUxQqf8n2Ef6w/edit?gid=728547760#gid=728547760">Abdel Alrahaman</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Basata Pay · Operation Center</p>
+    </footer>
+  </main>
+
+  <script>
+    const root = document.documentElement;
+    const canvas = document.getElementById('bgCanvas');
+    const ctx = canvas.getContext('2d');
+    const pointer = { x: innerWidth / 2, y: innerHeight / 2 };
+    let particles = [];
+
+    document.querySelectorAll('.service-card').forEach((card, index) => {
+      card.querySelector('.service-number').textContent = String(index + 1).padStart(2, '0');
+      const form = card.querySelector('.form-btn');
+      const sheet = card.querySelector('.sheet-btn');
+      const setLink = (link, url) => {
+  const href=(link.getAttribute("href")||"").trim();
+  const dataUrl=(url||"").trim();
+  const finalUrl=dataUrl && !dataUrl.includes("PASTE_GOOGLE") ? dataUrl : (href && !href.includes("PASTE_GOOGLE")?href:"");
+  if(finalUrl){link.href=finalUrl;link.classList.remove("is-placeholder");link.removeAttribute("aria-disabled");link.target="_blank";link.rel="noopener noreferrer";}
+  else{link.removeAttribute("href");link.classList.add("is-placeholder");link.setAttribute("aria-disabled","true");link.addEventListener("click",e=>e.preventDefault());}
+};
+      setLink(form, card.dataset.formUrl);
+      setLink(sheet, card.dataset.sheetUrl);
+    });
+    document.getElementById('serviceCount').textContent = document.querySelectorAll('.service-card').length + ' Services';
+
+    // Add real report URLs here when available. Keep the label and URL paired.
+    const reportLinks = [
+      { label: 'Contract Tracking', url: 'https://docs.google.com/spreadsheets/d/1Y59pWwpFXVETlaNR4mlgy94qxAnIStgnaUwWIi-IfEI/edit?gid=0#gid=0' },
+      { label: 'Updated Acceptance Accounts Data', url: 'https://docs.google.com/spreadsheets/d/1WXnX92oB_nkAUDnhm4jf2RB4WzyBDeldY-2bdvceOf4/edit?gid=1147242195#gid=1147242195' },
+      { label: 'Dashboard', url: '' }
+    ];
+    document.querySelectorAll('.report-link').forEach((link, index) => {
+      const item = reportLinks[index];
+      if (item) {
+        link.firstChild.textContent = item.label + ' ';
+        if (item.url.trim()) {
+          link.href = item.url.trim();
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          link.classList.remove('is-placeholder');
+          link.removeAttribute('aria-disabled');
+        }
+      }
+      if (link.classList.contains('is-placeholder')) link.addEventListener('click', e => e.preventDefault());
+    });
+
+    // Add supervisors as { name: 'Supervisor name', url: 'Google Sheet URL' }.
+    const departmentSheets = {
+      sme: [],
+      retail: []
+    };
+    function populateSupervisors(selectId, supervisors, placeholder) {
+      const select = document.getElementById(selectId);
+      supervisors.forEach(person => {
+        const option = document.createElement('option');
+        option.value = person.url;
+        option.textContent = person.name;
+        select.appendChild(option);
+      });
+      select.addEventListener('change', () => {
+        if (select.value) window.open(select.value, '_blank', 'noopener,noreferrer');
+      });
+    }
+    populateSupervisors('smeSupervisors', departmentSheets.sme);
+    populateSupervisors('retailSupervisors', departmentSheets.retail);
+
+    function resizeCanvas() {
+      canvas.width = innerWidth * devicePixelRatio; canvas.height = innerHeight * devicePixelRatio;
+      canvas.style.width = innerWidth + 'px'; canvas.style.height = innerHeight + 'px';
+      ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);
+      const count = Math.min(80, Math.floor((innerWidth * innerHeight) / 15000));
+      particles = Array.from({length:count},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*1.5+.6}));
+    }
+    addEventListener('pointermove', e => {
+      pointer.x=e.clientX; pointer.y=e.clientY;
+      root.style.setProperty('--mouse-x', (e.clientX/innerWidth*100)+'%');
+      root.style.setProperty('--mouse-y', (e.clientY/innerHeight*100)+'%');
+    });
+    function animate() {
+      ctx.clearRect(0,0,innerWidth,innerHeight);
+      particles.forEach((p,i)=>{
+        p.x+=p.vx; p.y+=p.vy;
+        if(p.x<0||p.x>innerWidth)p.vx*=-1;
+        if(p.y<0||p.y>innerHeight)p.vy*=-1;
+        ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2); ctx.fillStyle='rgba(255,255,255,.38)'; ctx.fill();
+        for(let j=i+1;j<particles.length;j++){
+          const q=particles[j], dx=p.x-q.x, dy=p.y-q.y, d=Math.hypot(dx,dy);
+          if(d<105){ctx.strokeStyle=`rgba(237,28,46,${.12*(1-d/105)})`;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();}
+        }
+      });
+      requestAnimationFrame(animate);
+    }
+    addEventListener('resize',resizeCanvas); resizeCanvas(); animate();
+  </script>
+</body>
+</html>
